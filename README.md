@@ -1,4 +1,4 @@
-# uphealth-us
+# Uphealth
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-uphealth-us is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://uphealth.us/
+Uphealth provides a health‑messaging platform that delivers short, federally‑sourced health messages to users at the right moment. Founded in 2012, the service curates over 18,000 messages across 31 health areas, leveraging public‑domain US federal sources such as CDC, NIH, and USPSTF. Uphealth’s Signal API lets developers integrate adaptive, audience‑safe messaging into health apps, with built‑in delivery intelligence, privacy‑first design, and compliance with public‑domain content licensing.
+
+**Areas:** Health · Messaging · API · FederalData · Healthcare
+
+## Uphealth on APIs.io
+
+Everything profiled for Uphealth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uphealth-us/](https://apis.io/providers/uphealth-us/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Uphealth Sandbox API](https://apis.io/apis/uphealth-us/uphealth-us-sandbox-api/) — Describe-only metadata for the Discovery sandbox corpus.
+- [Uphealth Streams API](https://apis.io/apis/uphealth-us/uphealth-us-streams-api/) — Create, read, and advance patient sequences.
+- [Uphealth Templates API](https://apis.io/apis/uphealth-us/uphealth-us-templates-api/) — Describe-only catalog of the live stream templates and their contracts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Uphealth Agentic Access](https://apis.io/agentic-access/uphealth-us/uphealth-us-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateStreamRequest](https://apis.io/schemas/uphealth-us/uphealth-us-create-stream-request/)
+- [CueResult](https://apis.io/schemas/uphealth-us/uphealth-us-cue-result/)
+- [SandboxTopics](https://apis.io/schemas/uphealth-us/uphealth-us-sandbox-topics/)
+- [StreamCreated](https://apis.io/schemas/uphealth-us/uphealth-us-stream-created/)
+- [StreamExhausted](https://apis.io/schemas/uphealth-us/uphealth-us-stream-exhausted/)
+- [StreamRead](https://apis.io/schemas/uphealth-us/uphealth-us-stream-read/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Uphealth Us Context](https://apis.io/jsonld/uphealth-us/uphealth-us-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Uphealth API Rules](https://apis.io/rules/uphealth-us/uphealth-us-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Uphealth Authentication](https://apis.io/security/uphealth-us/uphealth-us-authentication/)
+- [Uphealth Domain Security](https://apis.io/security/uphealth-us/uphealth-us-domain-security/)
+- [Uphealth Trust Center](https://apis.io/security/uphealth-us/uphealth-us-trust-center/)
+- [Uphealth Vulnerability Disclosure](https://apis.io/security/uphealth-us/uphealth-us-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://uphealth.us/)
+- [Documentation](https://uphealth.us/docs)
+- [Pricing](https://uphealth.us/pricing)
+- [Sign up](https://uphealth.us/signup)
+- [Security](https://uphealth.us/security#disclosure)
+- [Compliance](https://uphealth.us/security)
+- [Terms of service](https://uphealth.us/terms)
+- [Privacy policy](https://uphealth.us/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.3** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 73.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 48.9 |
+
+**Agent readiness 50.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.1** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/uphealth-us/](https://apis.io/providers/uphealth-us/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Uphealth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/uphealth-us/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
